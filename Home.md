@@ -61,7 +61,7 @@ public class RestRequestService {
 ```
 ## Additional Resources
 
-https://www.markdownguide.org/cheat-sheet/[Markdown Guide] ,
-https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax/[Documentation GitHub]
+[Markdown Guide](https://www.markdownguide.org/cheat-sheet),
+[Documentation GitHub](https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 
